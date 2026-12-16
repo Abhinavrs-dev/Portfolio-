@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abhinav RS — First-year BCA Student at JAIN University, Kochi. Aspiring Full Stack AI Developer exploring software engineering, artificial intelligence, digital products, and entrepreneurship." />
+  <meta name="theme-color" content="#05070B" />
+  <title>Abhinav RS — Aspiring Full Stack AI Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Subtle Background Layers (Grid, Noise, Pointer Illumination) -->
+  <div class="bg-layers" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+    <div class="bg-pointer-glow" id="pointer-glow"></div>
+  </div>
+
+  <!-- Optional Subtle Cursor Ring (Desktop Fine Pointer Only) -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Sticky / Floating Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Abhinav RS Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <span>AR</span>
+          <span class="brand-logo__dot"></span>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">ABHINAV RS</span>
+          <span class="brand-logo__sub">KOCHI · BCA '29</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="status-pill" title="Current collaboration availability">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span class="status-pill__label">OPEN TO LEARNING &amp; COLLABORATION</span>
+        </div>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle Dark / Light mode"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__inner container">
+        <div class="mobile-drawer__status">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span>OPEN TO LEARNING &amp; COLLABORATION</span>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link" data-section="home"><span>01</span>Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about"><span>02</span>About</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span>03</span>Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span>04</span>Projects</a></li>
+          <li><a href="#journey" class="mobile-nav-link" data-section="journey"><span>05</span>Journey</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>06</span>Contact</a></li>
+        </ul>
+        <div class="mobile-drawer__footer">
+          <span>JAIN University, Kochi · Class of 2029</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 01. HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="hero__radial" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <!-- Left Split: Editorial Positioning -->
+        <div class="hero__content">
+          <p class="eyebrow reveal">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            HELLO, I'M ABHINAV RS
+          </p>
+
+          <h1 class="hero__headline reveal" id="hero-heading">
+            Building <span class="text-accent">ideas</span>.<br />
+            Exploring <span class="text-accent-soft">technology</span>.<br />
+            Creating <span class="hero__typed-wrap"><span id="hero-typed">what's next.</span><span class="typed-caret" aria-hidden="true"></span></span>
+          </h1>
+
+          <p class="hero__intro reveal">
+            I'm an aspiring Full Stack AI Developer and BCA student exploring the world of software engineering, artificial intelligence, and digital product development.
+          </p>
+
+          <ul class="hero__meta reveal" aria-label="Academic background">
+            <li class="meta-chip">
+              <span class="meta-chip__label">Program</span>
+              <span class="meta-chip__value">BCA Student</span>
+            </li>
+            <li class="meta-chip">
+              <span class="meta-chip__label">Institution</span>
+              <span class="meta-chip__value">JAIN University, Kochi</span>
+            </li>
+            <li class="meta-chip">
+              <span class="meta-chip__label">Graduation</span>
+              <span class="meta-chip__value">Class of 2029</span>
+            </li>
+          </ul>
+
+          <div class="hero__actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+
+          <div class="hero__socials reveal" aria-label="Social links">
+            <a
+              href="https://github.com/abhinav-rs-placeholder"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              data-social="github"
+              aria-label="GitHub profile (editable placeholder URL)"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://linkedin.com/in/abhinav-rs-placeholder"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              data-social="linkedin"
+              aria-label="LinkedIn profile (editable placeholder URL)"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="mailto:abhinav.rs.placeholder@example.com"
+              class="social-link"
+              data-social="email"
+              aria-label="Email Abhinav RS (editable placeholder address)"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Split: Architectural AR Monogram / Portrait Frame -->
+        <div class="hero__visual reveal" aria-label="Abhinav RS identity visual">
+          <div class="identity-frame">
+            <div class="identity-frame__glow" aria-hidden="true"></div>
+            <div class="identity-frame__grid" aria-hidden="true"></div>
+
+            <!-- Precision Corner Markers -->
+            <span class="corner-tick corner-tick--tl" aria-hidden="true"></span>
+            <span class="corner-tick corner-tick--tr" aria-hidden="true"></span>
+            <span class="corner-tick corner-tick--bl" aria-hidden="true"></span>
+            <span class="corner-tick corner-tick--br" aria-hidden="true"></span>
+
+            <!-- Floating Technical Labels -->
+            <div class="float-tag float-tag--top">
+              <span class="float-tag__dot" aria-hidden="true"></span>
+              <span>IDENTITY // AR-01</span>
+            </div>
+
+            <div class="float-tag float-tag--mid">
+              <span>FOCUS: FULL STACK × AI</span>
+            </div>
+
+            <div class="float-tag float-tag--bottom">
+              <span>KOCHI · IN — BCA 2029</span>
+            </div>
+
+            <!--
+              PORTRAIT PLACEHOLDER / MONOGRAM:
+              To use a real portrait later, place your image at assets/portrait.jpg,
+              uncomment the <img> below, and remove or hide `.monogram-core`.
+            <img
+              src="assets/portrait.jpg"
+              alt="Portrait of Abhinav RS, BCA student and aspiring Full Stack AI Developer"
+              class="identity-frame__photo"
+            />
+            -->
+
+            <div class="monogram-core">
+              <div class="monogram-orbit monogram-orbit--outer" aria-hidden="true"></div>
+              <div class="monogram-orbit monogram-orbit--inner" aria-hidden="true"></div>
+              <div class="monogram-badge">
+                <span class="monogram-badge__letters">AR</span>
+                <span class="monogram-badge__caption">ABHINAV RS</span>
+              </div>
+            </div>
+
+            <div class="identity-frame__footer">
+              <div>
+                <span class="frame-stat__label">CURRENT TRACK</span>
+                <span class="frame-stat__value">First-Year BCA</span>
+              </div>
+              <div>
+                <span class="frame-stat__label">DIRECTION</span>
+                <span class="frame-stat__value">Products &amp; Startups</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue__text">SCROLL TO EXPLORE</span>
+        <span class="scroll-cue__track" aria-hidden="true">
+          <span class="scroll-cue__pulse"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ==================== 02. ABOUT ME ==================== -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / ABOUT</span>
+          <h2 class="section-title" id="about-heading">
+            More than just <span class="text-accent">learning to code</span>.
+          </h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <p class="about-lead">
+              I am an ambitious first-year BCA student at JAIN University, Kochi, exploring the intersection of software development, artificial intelligence, and entrepreneurship.
+            </p>
+            <p class="about-body">
+              Choosing computer applications came from a simple curiosity: understanding how the software and digital products we rely on every day are architected beneath the surface. Rather than treating programming as isolated syntax, I look at code as a medium for solving real problems.
+            </p>
+            <p class="about-body">
+              Right now, I am at the early stage of my engineering journey — strengthening my fundamentals, experimenting with full-stack web concepts and AI tools, and studying how startups turn technical ideas into useful, sustainable businesses.
+            </p>
+
+            <div class="about-signature">
+              <span class="about-signature__tag">POSITIONING</span>
+              <p>Early-stage builder. Clear long-term direction: useful digital products and technology-driven ventures.</p>
+            </div>
+          </div>
+
+          <div class="pillars-stack">
+            <article class="pillar-card reveal">
+              <div class="pillar-card__num">01</div>
+              <div class="pillar-card__content">
+                <h3>Technology</h3>
+                <p>Understanding software, programming foundations, artificial intelligence, and how modern digital systems operate.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-card__num">02</div>
+              <div class="pillar-card__content">
+                <h3>Building</h3>
+                <p>Experimenting with small projects, developing web applications, and transforming early concepts into working products.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-card__num">03</div>
+              <div class="pillar-card__content">
+                <h3>Entrepreneurship</h3>
+                <p>Exploring business models, startup opportunities, product thinking, and how technology creates real-world value.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. TECHNICAL SKILLS ==================== -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">02 / TOOLKIT</span>
+            <h2 class="section-title" id="skills-heading">
+              My current <span class="text-accent">technical toolkit</span>.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            An honest snapshot of the languages, development areas, and tools I am actively learning and practicing — without inflated percentages.
+          </p>
+        </div>
+
+        <!-- Skill Stage Filter & Legend -->
+        <div class="toolbar reveal" role="region" aria-label="Filter skills by familiarity stage">
+          <div class="filter-tabs" id="skill-filters" role="tablist" aria-label="Skill stages">
+            <button type="button" class="filter-tab is-active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-skill-filter="Practicing" role="tab" aria-selected="false">Practicing</button>
+            <button type="button" class="filter-tab" data-skill-filter="Learning" role="tab" aria-selected="false">Learning</button>
+            <button type="button" class="filter-tab" data-skill-filter="Familiar with" role="tab" aria-selected="false">Familiar with</button>
+          </div>
+          <div class="stage-legend" aria-label="Stage definitions">
+            <span class="legend-item"><span class="stage-dot stage-dot--practicing"></span>Practicing</span>
+            <span class="legend-item"><span class="stage-dot stage-dot--learning"></span>Learning</span>
+            <span class="legend-item"><span class="stage-dot stage-dot--familiar"></span>Familiar with</span>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-container">
+          <!-- Populated dynamically from PORTFOLIO_DATA.skills in script.js -->
+        </div>
+
+        <noscript>
+          <p class="noscript-note">Enable JavaScript to view interactive skill filters. Core areas: Programming (HTML, CSS, JavaScript, Python, C, C++), Development (Frontend, Backend, Responsive Web Design, API Integration), Tools (VS Code, Git, GitHub, AI Development Tools).</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ==================== 04. FEATURED PROJECTS ==================== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">03 / WORK &amp; CONCEPTS</span>
+            <h2 class="section-title" id="projects-heading">
+              From ideas to <span class="text-accent">actual builds</span>.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Each entry clearly distinguishes between active builds, early concepts, and planned practice projects — transparency matters as much as ambition.
+          </p>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-tabs" id="project-filters" role="tablist" aria-label="Project categories">
+            <button type="button" class="filter-tab is-active" data-project-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-project-filter="Web Development" role="tab" aria-selected="false">Web Development</button>
+            <button type="button" class="filter-tab" data-project-filter="AI & Experiments" role="tab" aria-selected="false">AI &amp; Experiments</button>
+            <button type="button" class="filter-tab" data-project-filter="Applications" role="tab" aria-selected="false">Applications</button>
+            <button type="button" class="filter-tab" data-project-filter="Academic Projects" role="tab" aria-selected="false">Academic Projects</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-container">
+          <!-- Populated dynamically from PORTFOLIO_DATA.projects in script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05. MY JOURNEY ==================== -->
+    <section class="section section--alt" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">04 / JOURNEY</span>
+            <h2 class="section-title" id="journey-heading">
+              Education &amp; <span class="text-accent">growth timeline</span>.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Milestones mapping the foundation of my academic degree, technical exploration, and future build phases.
+          </p>
+        </div>
+
+        <div class="journey-layout">
+          <div class="timeline" id="timeline-container">
+            <!-- Populated dynamically from PORTFOLIO_DATA.journey in script.js -->
+          </div>
+
+          <aside class="journey-aside reveal" aria-label="Expandable milestone categories">
+            <div class="aside-card">
+              <span class="aside-card__tag">LIVING ROADMAP</span>
+              <h3>Built to grow over 2026–2029</h3>
+              <p>
+                This timeline is structured cleanly in <code>script.js</code> so new chapters can be added as they happen without altering the layout.
+              </p>
+              <ul class="milestone-types">
+                <li>Academic Milestones</li>
+                <li>New Technical Skills</li>
+                <li>Shipped Projects</li>
+                <li>Competitions &amp; Hackathons</li>
+                <li>Workshops &amp; Seminars</li>
+                <li>Internships</li>
+                <li>Certifications</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06. ACHIEVEMENTS & CERTIFICATIONS ==================== -->
+    <section class="section" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">05 / CREDENTIALS</span>
+            <h2 class="section-title" id="achievements-heading">
+              Achievements &amp; <span class="text-accent">certifications</span>.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            A dedicated record reserved strictly for earned milestones, verified certificates, and real academic or technical accomplishments.
+          </p>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-tabs" id="achievement-filters" role="tablist" aria-label="Achievement categories">
+            <button type="button" class="filter-tab is-active" data-achievement-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-achievement-filter="Academic Achievements" role="tab" aria-selected="false">Academic Achievements</button>
+            <button type="button" class="filter-tab" data-achievement-filter="Programming Achievements" role="tab" aria-selected="false">Programming Achievements</button>
+            <button type="button" class="filter-tab" data-achievement-filter="Project Milestones" role="tab" aria-selected="false">Project Milestones</button>
+            <button type="button" class="filter-tab" data-achievement-filter="Certifications" role="tab" aria-selected="false">Certifications</button>
+            <button type="button" class="filter-tab" data-achievement-filter="Technical Events" role="tab" aria-selected="false">Technical Events</button>
+            <button type="button" class="filter-tab" data-achievement-filter="Leadership and Community" role="tab" aria-selected="false">Leadership &amp; Community</button>
+          </div>
+        </div>
+
+        <div id="achievements-container" class="reveal">
+          <!-- Renders clean empty state or verified items from PORTFOLIO_DATA.achievements -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 07. BEYOND CODE ==================== -->
+    <section class="section section--alt" id="beyond-code" aria-labelledby="beyond-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">06 / PERSPECTIVE</span>
+            <h2 class="section-title" id="beyond-heading">
+              Beyond code — <span class="text-accent">how I think</span>.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Technology does not exist in a vacuum. Understanding markets, incentives, and product design shapes the kind of software worth building.
+          </p>
+        </div>
+
+        <div class="perspectives-grid">
+          <article class="perspective-card reveal">
+            <span class="perspective-card__tag">01 · VENTURE MINDSET</span>
+            <h3>Entrepreneurship</h3>
+            <p>Thinking beyond implementation to ask who a product serves, what friction it removes, and why it deserves to exist.</p>
+          </article>
+
+          <article class="perspective-card reveal">
+            <span class="perspective-card__tag">02 · EXECUTION</span>
+            <h3>Startups</h3>
+            <p>Studying how small teams move from rough prototypes to focused products, iterate on user feedback, and solve underserved problems.</p>
+          </article>
+
+          <article class="perspective-card reveal">
+            <span class="perspective-card__tag">03 · SYSTEMS &amp; VALUE</span>
+            <h3>Business &amp; Economics</h3>
+            <p>Following unit economics, pricing models, and market dynamics to understand what makes digital products sustainable long term.</p>
+          </article>
+
+          <article class="perspective-card reveal">
+            <span class="perspective-card__tag">04 · APPLIED INTELLIGENCE</span>
+            <h3>AI Innovation</h3>
+            <p>Watching how modern AI workflows reshape software interfaces, developer velocity, and entirely new categories of consumer tools.</p>
+          </article>
+
+          <article class="perspective-card reveal">
+            <span class="perspective-card__tag">05 · CRAFT</span>
+            <h3>Product Development</h3>
+            <p>Bridging design clarity with engineering discipline — balancing speed, usability, and clean architecture from day one.</p>
+          </article>
+
+          <article class="perspective-card reveal">
+            <span class="perspective-card__tag">06 · HORIZON</span>
+            <h3>Technology Trends</h3>
+            <p>Keeping an analytical eye on emerging developer ecosystems, cloud infrastructure, and shifts in how people interact with software.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 08. CONTACT ==================== -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-index">07 / CONNECT</span>
+            <h2 class="section-title contact-title" id="contact-heading">
+              Have an idea? <span class="text-accent">Let's build something.</span>
+            </h2>
+            <p class="contact-lead">
+              I'm always interested in learning, exchanging ideas, exploring technology, and connecting with people who enjoy building meaningful things.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-card">
+                <div class="channel-card__meta">
+                  <span class="channel-card__label">Email <span class="placeholder-tag">Editable Placeholder</span></span>
+                  <a href="mailto:abhinav.rs.placeholder@example.com" class="channel-card__value" id="contact-email-link">
+                    abhinav.rs.placeholder@example.com
+                  </a>
+                </div>
+                <button type="button" class="btn-icon" id="copy-email-btn" aria-label="Copy email address" title="Copy email">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                  <span id="copy-email-text">Copy</span>
+                </button>
+              </div>
+
+              <a href="https://github.com/abhinav-rs-placeholder" target="_blank" rel="noopener noreferrer" class="channel-card channel-card--link" data-social="github">
+                <div class="channel-card__meta">
+                  <span class="channel-card__label">GitHub <span class="placeholder-tag">Editable Placeholder</span></span>
+                  <span class="channel-card__value">github.com/abhinav-rs-placeholder</span>
+                </div>
+                <svg class="channel-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+
+              <a href="https://linkedin.com/in/abhinav-rs-placeholder" target="_blank" rel="noopener noreferrer" class="channel-card channel-card--link" data-social="linkedin">
+                <div class="channel-card__meta">
+                  <span class="channel-card__label">LinkedIn <span class="placeholder-tag">Editable Placeholder</span></span>
+                  <span class="channel-card__value">linkedin.com/in/abhinav-rs-placeholder</span>
+                </div>
+                <svg class="channel-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your full name" autocomplete="name" required />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">Email</label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Collaboration, project idea, or hello" required />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Tell me what you're exploring or building..." required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <span>Validate &amp; Prepare Message</span>
+                  <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+                <p class="form-hint">Static portfolio mode — no backend server required.</p>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo__mark brand-logo__mark--sm" aria-hidden="true">
+          <span>AR</span>
+          <span class="brand-logo__dot"></span>
+        </span>
+        <div>
+          <p class="footer-name">Abhinav RS</p>
+          <p class="footer-meta">BCA Student · JAIN University, Kochi · Class of 2029</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Abhinav RS. Crafted with HTML5, CSS3 &amp; Vanilla JS.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

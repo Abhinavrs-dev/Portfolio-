@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="pyGlow" cx="70%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#00A8FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05070B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#060910"/>
+  <rect width="800" height="500" fill="url(#pyGlow)"/>
+  <rect x="68" y="54" width="664" height="392" rx="12" fill="#0A0F19" stroke="rgba(255,255,255,0.1)"/>
+  <line x1="68" y1="96" x2="732" y2="96" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="94" cy="75" r="4" fill="#1677FF"/>
+  <circle cx="110" cy="75" r="4" fill="rgba(255,255,255,0.18)"/>
+  <circle cx="126" cy="75" r="4" fill="rgba(255,255,255,0.18)"/>
+  <text x="400" y="79" text-anchor="middle" fill="#929BAD" font-family="monospace" font-size="10">PYTHON LABS // AUTOMATION &amp; AI EXPERIMENTS</text>
+  <g font-family="monospace" font-size="12">
+    <text x="98" y="136" fill="#6CB8FF">01  import</text><text x="176" y="136" fill="#F5F7FC"> pathlib, json</text>
+    <text x="98" y="164" fill="#929BAD">02</text><text x="130" y="164" fill="#929BAD"># Early exploration modules</text>
+    <text x="98" y="192" fill="#6CB8FF">03  def</text><text x="156" y="192" fill="#F5F7FC"> experiment_runner(topic):</text>
+    <text x="98" y="220" fill="#929BAD">04</text><text x="150" y="220" fill="#F5F7FC">return {"topic": topic, "stage": "learning"}</text>
+  </g>
+  <rect x="98" y="264" width="188" height="142" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.08)"/>
+  <text x="116" y="294" fill="#6CB8FF" font-family="monospace" font-size="9.5">SCRIPT 01</text>
+  <text x="116" y="320" fill="#F5F7FC" font-family="sans-serif" font-size="13" font-weight="600">CLI Utilities</text>
+  <text x="116" y="344" fill="#929BAD" font-family="sans-serif" font-size="11">File sorting &amp; parsing</text>
+  <rect x="116" y="368" width="80" height="18" rx="4" fill="rgba(22,119,255,0.16)"/>
+  <text x="156" y="380" text-anchor="middle" fill="#6CB8FF" font-family="monospace" font-size="8.5">EXPLORING</text>
+  <rect x="306" y="264" width="188" height="142" rx="8" fill="#0D1422" stroke="rgba(22,119,255,0.35)"/>
+  <text x="324" y="294" fill="#00A8FF" font-family="monospace" font-size="9.5">SCRIPT 02</text>
+  <text x="324" y="320" fill="#F5F7FC" font-family="sans-serif" font-size="13" font-weight="600">Prompt Tools</text>
+  <text x="324" y="344" fill="#929BAD" font-family="sans-serif" font-size="11">API &amp; text workflows</text>
+  <rect x="324" y="368" width="80" height="18" rx="4" fill="rgba(0,168,255,0.16)"/>
+  <text x="364" y="380" text-anchor="middle" fill="#6CB8FF" font-family="monospace" font-size="8.5">AI LAB</text>
+  <rect x="514" y="264" width="188" height="142" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.08)"/>
+  <text x="532" y="294" fill="#6CB8FF" font-family="monospace" font-size="9.5">SCRIPT 03</text>
+  <text x="532" y="320" fill="#F5F7FC" font-family="sans-serif" font-size="13" font-weight="600">Logic Drills</text>
+  <text x="532" y="344" fill="#929BAD" font-family="sans-serif" font-size="11">Algorithms &amp; problem solving</text>
+  <rect x="532" y="368" width="80" height="18" rx="4" fill="rgba(255,255,255,0.06)"/>
+  <text x="572" y="380" text-anchor="middle" fill="#929BAD" font-family="monospace" font-size="8.5">PRACTICE</text>
+</svg>

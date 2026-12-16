@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="calcGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#00A8FF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#05070B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#060910"/>
+  <rect width="800" height="500" fill="url(#calcGlow)"/>
+  <rect x="248" y="42" width="304" height="416" rx="18" fill="#0A0F19" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="270" y="64" width="260" height="96" rx="10" fill="#05070B" stroke="rgba(255,255,255,0.07)"/>
+  <text x="512" y="96" text-anchor="end" fill="#929BAD" font-family="monospace" font-size="13">128 × (4 + 2.5)</text>
+  <text x="512" y="138" text-anchor="end" fill="#F5F7FC" font-family="sans-serif" font-size="34" font-weight="600">832</text>
+  <g font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle">
+    <rect x="270" y="180" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="298" y="211" fill="#6CB8FF">AC</text>
+    <rect x="338" y="180" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="366" y="211" fill="#929BAD">( )</text>
+    <rect x="406" y="180" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="434" y="211" fill="#929BAD">%</text>
+    <rect x="474" y="180" width="56" height="52" rx="8" fill="rgba(22,119,255,0.16)" stroke="#1677FF" stroke-opacity="0.45"/>
+    <text x="502" y="211" fill="#6CB8FF">÷</text>
+    <rect x="270" y="244" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="298" y="275" fill="#F5F7FC">7</text>
+    <rect x="338" y="244" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="366" y="275" fill="#F5F7FC">8</text>
+    <rect x="406" y="244" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="434" y="275" fill="#F5F7FC">9</text>
+    <rect x="474" y="244" width="56" height="52" rx="8" fill="rgba(22,119,255,0.16)" stroke="#1677FF" stroke-opacity="0.45"/>
+    <text x="502" y="275" fill="#6CB8FF">×</text>
+    <rect x="270" y="308" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="298" y="339" fill="#F5F7FC">4</text>
+    <rect x="338" y="308" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="366" y="339" fill="#F5F7FC">5</text>
+    <rect x="406" y="308" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="434" y="339" fill="#F5F7FC">6</text>
+    <rect x="474" y="308" width="56" height="52" rx="8" fill="rgba(22,119,255,0.16)" stroke="#1677FF" stroke-opacity="0.45"/>
+    <text x="502" y="339" fill="#6CB8FF">−</text>
+    <rect x="270" y="372" width="124" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="332" y="403" fill="#F5F7FC">0</text>
+    <rect x="406" y="372" width="56" height="52" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.06)"/>
+    <text x="434" y="403" fill="#F5F7FC">.</text>
+    <rect x="474" y="372" width="56" height="52" rx="8" fill="#1677FF"/>
+    <text x="502" y="403" fill="#F5F7FC">=</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="todoGlow" cx="35%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#1677FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05070B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#060910"/>
+  <rect width="800" height="500" fill="url(#todoGlow)"/>
+  <rect x="96" y="56" width="608" height="388" rx="12" fill="#0A0F19" stroke="rgba(255,255,255,0.1)"/>
+  <text x="128" y="96" fill="#F5F7FC" font-family="sans-serif" font-size="16" font-weight="600">Task Architecture</text>
+  <rect x="556" y="76" width="116" height="26" rx="6" fill="rgba(22,119,255,0.16)" stroke="#1677FF" stroke-opacity="0.4"/>
+  <text x="614" y="93" text-anchor="middle" fill="#6CB8FF" font-family="monospace" font-size="9.5">LOCAL STORAGE</text>
+  <line x1="128" y1="118" x2="672" y2="118" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="128" y="142" width="544" height="58" rx="8" fill="#0D1422" stroke="rgba(22,119,255,0.35)"/>
+  <circle cx="158" cy="171" r="9" fill="#1677FF"/>
+  <path d="M 154 171 L 157 174 L 163 168" stroke="#F5F7FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="182" y="167" fill="#F5F7FC" font-family="sans-serif" font-size="13" font-weight="500">Implement keyboard-accessible state management</text>
+  <text x="182" y="185" fill="#929BAD" font-family="monospace" font-size="9.5">PRIORITY: HIGH · JS DOM</text>
+  <rect x="128" y="214" width="544" height="58" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="158" cy="243" r="9" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+  <text x="182" y="239" fill="#F5F7FC" font-family="sans-serif" font-size="13" font-weight="500">Filter tasks by status &amp; deadline</text>
+  <text x="182" y="257" fill="#929BAD" font-family="monospace" font-size="9.5">PRIORITY: MEDIUM · FILTERING</text>
+  <rect x="128" y="286" width="544" height="58" rx="8" fill="#0D1422" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="158" cy="315" r="9" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+  <text x="182" y="311" fill="#F5F7FC" font-family="sans-serif" font-size="13" font-weight="500">Persist structured JSON snapshots</text>
+  <text x="182" y="329" fill="#929BAD" font-family="monospace" font-size="9.5">PRIORITY: CORE · STORAGE API</text>
+  <rect x="128" y="366" width="544" height="46" rx="8" fill="#080C14" stroke="rgba(255,255,255,0.06)"/>
+  <text x="148" y="393" fill="#6CB8FF" font-family="monospace" font-size="10.5">+ Add new item...</text>
+</svg>
